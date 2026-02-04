@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+matplotlib
+pulp
+pennylane
+networkx
+fairlearn
+fpdf
+openpyxl
+scikit-learn
+transformers
+plotly
